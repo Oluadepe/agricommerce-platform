@@ -401,14 +401,14 @@ preparation of this evidence report.
 
 | Property | Recorded result |
 |---|---|
-| Execution date | REPLACE_EXECUTION_DATE |
+| Execution date | 2026-11-29T22:23:54+01:00 |
 | Infrastructure source revision | d13daa46e5fe05a2de4145bc8130cc498d0ea621 |
 | Git branch | feat/repository-governance |
 | Initial working tree | Clean |
 | Ruleset regression tests | 13 passed |
 | Audit regression tests | 8 passed |
 | Combined regression tests | 21 passed |
-| Test duration | REPLACE_TEST_DURATION seconds |
+| Test duration | 2.597 seconds |
 | Validation exit code | 0 |
 | Evidence capture exit code | 0 |
 
