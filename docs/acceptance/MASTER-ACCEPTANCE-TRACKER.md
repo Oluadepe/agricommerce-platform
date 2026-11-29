@@ -589,7 +589,20 @@ project readiness.
 They do not independently establish acceptance
 of a complete AgriCommerce engineering phase.
 
+
 ## 16. Related engineering documentation
+
+### Phase-specific acceptance trackers
+
+| Phase | Acceptance document | Status |
+|---|---|---|
+| PH-01 | [Project Foundation and Engineering Acceptance](PHASE-01-ACCEPTANCE.md) | In progress |
+
+Additional phase-specific acceptance trackers will be
+linked as their corresponding engineering phases
+enter implementation.
+
+### Architecture, incidents and evidence
 
 - [Platform overview](../../README.md)
 - [Infrastructure selection ADR](../adr/ADR-001-infrastructure-selection.md)
@@ -598,9 +611,8 @@ of a complete AgriCommerce engineering phase.
 - [Kubernetes cluster upgrade scenario](../scenarios/OPS-001-kubernetes-cluster-upgrade.md)
 - [Infrastructure governance implementation PR](https://github.com/Oluadepe/agricommerce-infrastructure/pull/1)
 
-Additional phase-specific acceptance and evidence
-documents will be linked after they have been created
-and validated.
+Additional engineering evidence documents will be
+linked after they have been created and validated.
 
 ## 17. Maintenance requirements
 
