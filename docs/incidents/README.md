@@ -134,17 +134,20 @@ recorded in the current governance implementation.
 | Closed | Incident documentation reviewed and remaining actions recorded |
 | Reopened | Previously resolved failure has recurred |
 
+
 ## 8. Incident register
 
 | Incident ID | Description | Environment | Severity | Status |
 |---|---|---|---|---|
-| GOV-007-INC-001 | Invalid executable headers across governance automation scripts | Development and regression testing | SEV-3 | Resolved |
-| GOV-008-INC-001 | Incorrect working directory during isolated audit testing | Development | SEV-4 | Resolved |
+| [GOV-007-INC-001](GOV-007-INC-001.md) | Invalid executable headers across governance automation scripts | Development and regression testing | SEV-3 | Resolved |
+| [GOV-008-INC-001](GOV-008-INC-001.md) | Incorrect working directory during isolated audit testing | Development | SEV-4 | Resolved |
 
 Detailed incident reports are maintained in this
 directory as separate version-controlled documents.
 
-Their links will be added when the reports are published.
+Select an incident identifier to review its detailed
+investigation, root cause analysis, corrective actions,
+recovery validation and outstanding preventive actions.
 
 ## 9. Incident summary: GOV-007-INC-001
 
